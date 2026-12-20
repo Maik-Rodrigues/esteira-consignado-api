@@ -1,0 +1,10 @@
+@url = http://localhost:5042
+
+### Cria uma proposta (CPF fictício, usado só para teste)
+POST {{url}}/propostas
+Content-Type: application/json
+
+{ "cpf": "529.982.247-25", "valor": 1000, "parcelas": 12, "taxaMensal": 0.01 }
+
+### Busca a proposta criada
+GET {{url}}/propostas/1
