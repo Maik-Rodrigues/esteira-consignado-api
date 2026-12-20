@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/EsteiraConsignado.Api/EsteiraConsignado.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/EsteiraConsignado.Tests/EsteiraConsignado.Tests.csproj" />
+  </Folder>
+</Solution>
